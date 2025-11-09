@@ -1,0 +1,30 @@
+[
+  //温度湿度数据
+  {
+    "SlaveId": 1,
+    "FunctionCode": 3,
+    "StartAddress": 0,
+    "Count": 19
+  },
+  //故障状态
+  {
+    "SlaveId": 2,
+    "FunctionCode": 3,
+    "StartAddress": 19,
+    "Count": 17
+  },
+  //区域状态
+  {
+    "SlaveId": 3,
+    "FunctionCode": 3,
+    "StartAddress": 36,
+    "Count": 2
+  },
+  //设备状态
+  {
+    "SlaveId": 5,
+    "FunctionCode": 1,
+    "StartAddress": 0,
+    "Count": 17
+  }
+]

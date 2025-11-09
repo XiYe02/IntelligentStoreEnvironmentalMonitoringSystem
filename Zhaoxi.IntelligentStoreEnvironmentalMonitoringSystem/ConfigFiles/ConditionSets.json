@@ -1,0 +1,24 @@
+[
+  {
+    "RegionNo": 1001,
+    "Condition_T": {
+      "MinValue": 15.0,
+      "MaxValue": 28.5
+    },
+    "Condition_H": {
+      "MinValue": 30,
+      "MaxValue": 70
+    }
+  },
+  {
+    "RegionNo": 1002,
+    "Condition_T": {
+      "MinValue": 10.0,
+      "MaxValue": 25.5
+    },
+    "Condition_H": {
+      "MinValue": 35,
+      "MaxValue": 75
+    }
+  }
+]

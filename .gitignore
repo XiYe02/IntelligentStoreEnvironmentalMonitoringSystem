@@ -1,0 +1,34 @@
+# 忽略编译文件
+bin/
+obj/
+
+# Visual Studio 生成文件
+.vs/
+*.user
+*.suo
+
+# NuGet Packages
+packages/
+*.nupkg
+
+# 备份文件
+*.bak
+*.tmp
+
+# 日志
+*.log
+
+# 发布文件
+Publish/
+*.exe
+*.dll
+*.pdb
+
+# ReSharper / Rider
+_ReSharper*/
+.idea/
+*.DotSettings.user
+
+# 系统文件
+Thumbs.db
+Desktop.ini
